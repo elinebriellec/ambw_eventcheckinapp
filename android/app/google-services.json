@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "655780773167",
+    "project_id": "event-checkin-app-1",
+    "storage_bucket": "event-checkin-app-1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:655780773167:android:bb244078fade70df5a35da",
+        "android_client_info": {
+          "package_name": "com.example.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABCCSWcDxGGPQaTQV6qGVIyfuxTZZaJAg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:655780773167:android:695bfe650c3780875a35da",
+        "android_client_info": {
+          "package_name": "com.example.event_checkin_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABCCSWcDxGGPQaTQV6qGVIyfuxTZZaJAg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
